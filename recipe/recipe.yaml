@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.13"
+  version: "0.4.14"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/t/tau-ai/tau_ai-${{ version }}.tar.gz
-    sha256: 4b66e4e49008dddae1a883ec545ff3924dec1f68126f6e24c39f1c0c0f2c928a
+    sha256: a70d2814c1e70445c7cdca5d7d29eeccc32696f06e4f3dda06cf6e60459204a7
 
 build:
   number: 0
